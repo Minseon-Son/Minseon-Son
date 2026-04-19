@@ -1,4 +1,6 @@
-## Hi there 👋
+## Minseon Son 👋
+### Ewha Wonmans University DS major, cyber security minor, junior
+### 
 
 <!--
 **Minseon-Son/Minseon-Son** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
