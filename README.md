@@ -1,5 +1,5 @@
 ## Minseon Son 👋
-### Ewha Wonmans University DS major, cyber security minor, junior
+### Ewha Wonmans University DS major, Cyber security/Computer Science minor, junior
 ### 
 
 <!--
